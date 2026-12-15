@@ -36,6 +36,3 @@ On voit l'eau plus sombre se déplacer. Il n'y a pas de poissons.
 Reaper
 TouchDesigner 2023.12480
 OBS Studio
-
-### Adresses
-pi-04.local:8080 -> Rasperry Pi de la Webcam ?
