@@ -13,6 +13,7 @@
 
 ## Runbook des interactions
 ### Mode veille
+On voit l'eau plus sombre se déplacer. Il n'y a pas de poissons.
 
 ### Mode actif
 - Automatique -> Effets de caustique / l'eau se déplace
@@ -23,10 +24,12 @@
 - Détection de son dans le microphone -> Fait vibrer l'eau
 
 ## Plan de l'espace
+![plan de haut](poisson.gif)
+![plan de face](poisson.gif)
 
 ## Médias
 `poisson.gif` - Animation - Réalisée par Kye Boustani
-![alt text](poisson.gif)
+![gif du poisson](poisson.gif)
 
 ## Documentation technique
 ### Logiciels
