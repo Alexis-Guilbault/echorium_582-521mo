@@ -13,19 +13,19 @@
 
 ## Runbook des interactions
 ### Mode veille
-On voit l'eau plus sombre se déplacer. Il n'y a pas de poissons.
+On voit de l'eau sombre se déplacer. Il n'y a pas de poissons.
 
 ### Mode actif
 - Automatique -> Effets de caustique / l'eau se déplace
 - Automatique -> Les poissons se déplacent dans l'eau
 - Détection de la main -> L'eau se déforme où la main est placée
 - Détection de la main -> Les poissons se dirigent vers la main
-- Détection de voix -> Voix modifiée avec sons de bulles
+- Détection de voix -> Voix modifiée pour donner un ambiance sous-marin
 - Détection de son dans le microphone -> Fait vibrer l'eau
 
 ## Plan de l'espace
-![plan de haut](poisson.gif)
-![plan de face](poisson.gif)
+![plan de haut](./maquettes/maquette_haut.png)
+![plan de face](./maquettes/maquette_face.png)
 
 ## Médias
 `poisson.gif` - Animation - Réalisée par Kye Boustani
@@ -33,6 +33,16 @@ On voit l'eau plus sombre se déplacer. Il n'y a pas de poissons.
 
 ## Documentation technique
 ### Logiciels
-Reaper
-TouchDesigner 2023.12480
-OBS Studio
+- Reaper
+- TouchDesigner 2023.12480
+- OBS Studio
+
+### Matériel physique
+- Microphone (interactif)
+- Rasperry Pi
+- Webcam (interactif)
+- Support à microphone x2
+- Projecteur x 3
+- Bâtons RGB x3
+- Ordinateur central
+- Carte Son

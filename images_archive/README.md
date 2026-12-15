@@ -1,0 +1,1 @@
+Images d'archive de l'installation finale.
